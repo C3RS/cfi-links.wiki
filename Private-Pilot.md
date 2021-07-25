@@ -1,3 +1,4 @@
 # Private Pilot Links
-
-[Lycoming Engine Troubleshooting Guide](https://www.lycoming.com/sites/default/files/SSP-475.pdf)
+| *Engine Operation |  |
+|--|--|
+| Lycoming Engine Troubleshooting Guide | [Here](https://www.lycoming.com/sites/default/files/SSP-475.pdf) |
